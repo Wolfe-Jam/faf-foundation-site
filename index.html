@@ -738,11 +738,10 @@
                 FAF <span>Foundation</span>
             </a>
             <ul class="nav-links">
-                <li><a href="#news">News</a></li>
-                <li><a href="#spec">Spec</a></li>
-                <li><a href="#adopters">Adoption</a></li>
-                <li><a href="#integrate">Integrate</a></li>
+                <li><a href="#standards">Standards</a></li>
                 <li><a href="#governance">Governance</a></li>
+                <li><a href="#timeline">Milestones</a></li>
+                <li><a href="#where">Where to Go</a></li>
                 <li><a href="#join">Join</a></li>
             </ul>
             <div class="hamburger" onclick="toggleMenu()">
@@ -793,370 +792,68 @@
         </div>
     </section>
 
-    <!-- News Section -->
-    <section class="news" id="news" style="padding: 3rem 0; background: linear-gradient(135deg, #00aa55 0%, #008040 100%);">
+    <!-- Standards Record -->
+    <section id="standards" style="padding: 5rem 0; background: var(--bg-secondary);">
         <div class="container">
-            <div style="max-width: 900px; margin: 0 auto;">
-                <h2 style="color: white; text-align: center; font-size: 1.5rem; margin-bottom: 2rem; text-transform: uppercase; letter-spacing: 0.1em;">Latest News</h2>
-
-                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
-                    <!-- Slot 1: Three IANA-Registered Media Types -->
-                    <div style="background: white; border-radius: 12px; padding: 1.5rem; box-shadow: 0 4px 20px rgba(0,0,0,0.15);">
-                        <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
-                            <span style="background: #1a1a1a; color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 600;">STANDARDS</span>
-                            <span style="color: var(--muted); font-size: 0.8rem;">Jun 2026</span>
-                        </div>
-                        <h3 style="color: var(--dark); font-size: 1.1rem; margin-bottom: 0.5rem;">Three IANA-Registered Media Types</h3>
-                        <p style="color: var(--gray); font-size: 0.9rem; margin-bottom: 1rem;"><code style="background: #f5f0e8; padding: 0.15rem 0.4rem; border-radius: 3px; font-size: 0.85rem;">.faf</code> context, <code style="background: #f5f0e8; padding: 0.15rem 0.4rem; border-radius: 3px; font-size: 0.85rem;">.fafm</code> memory, <code style="background: #f5f0e8; padding: 0.15rem 0.4rem; border-radius: 3px; font-size: 0.85rem;">.fafa</code> agent — registered with IANA.</p>
-                        <div style="display: flex; flex-direction: column; gap: 0.5rem;">
-                            <a href="https://www.iana.org/assignments/media-types/application/vnd.faf+yaml" style="color: #1a1a1a; font-size: 0.85rem; font-weight: 600; text-decoration: none;">View on IANA →</a>
-                            <a href="https://datatracker.ietf.org/doc/draft-wolfe-faf-format/" style="color: var(--accent); font-size: 0.85rem; font-weight: 600; text-decoration: none;">Internet-Draft →</a>
-                        </div>
+            <h2 class="section-title">The Standards Record</h2>
+            <p class="section-subtitle">What has been registered, filed and published</p>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 2.5rem;">
+                <div style="background: var(--white); border-radius: 12px; padding: 1.5rem; border: 1px solid var(--border);">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                        <span style="background: var(--dark); color: white; padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 0.7rem; font-weight: 600;">IANA</span>
+                        <span style="color: var(--muted); font-size: 0.8rem;">Oct 30 2025</span>
                     </div>
-
-                    <!-- Slot 2: 250,000 Downloads -->
-                    <div style="background: white; border-radius: 12px; padding: 1.5rem; box-shadow: 0 4px 20px rgba(0,0,0,0.15);">
-                        <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
-                            <span style="background: #1a1a1a; color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 600;">MILESTONE</span>
-                            <span style="color: var(--muted); font-size: 0.8rem;">Dec 2026</span>
-                        </div>
-                        <h3 style="color: var(--dark); font-size: 1.1rem; margin-bottom: 0.5rem;">250,000 Downloads</h3>
-                        <p style="color: var(--gray); font-size: 0.9rem; margin-bottom: 1rem;">Across 36 packages on npm, PyPI, and crates.io.</p>
-                        <div style="display: flex; flex-direction: column; gap: 0.5rem;">
-                            <a href="https://faf.one/blog/two-hundred-fifty-thousand" style="color: #1a1a1a; font-size: 0.85rem; font-weight: 600; text-decoration: none;">Read more →</a>
-                            <a href="https://faf.one/downloads" style="color: var(--accent); font-size: 0.85rem; font-weight: 600; text-decoration: none;">Full breakdown →</a>
-                        </div>
+                    <h3 style="color: var(--dark); font-size: 1.05rem; margin-bottom: 0.4rem;">application/vnd.faf+yaml</h3>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-bottom: 0.75rem;"><code>.faf</code>: project context.</p>
+                    <a href="https://www.iana.org/assignments/media-types/application/vnd.faf+yaml" style="color: var(--accent); font-size: 0.85rem; font-weight: 600; text-decoration: none; margin-right: 1rem;">IANA record →</a>
+                </div>
+                <div style="background: var(--white); border-radius: 12px; padding: 1.5rem; border: 1px solid var(--border);">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                        <span style="background: var(--dark); color: white; padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 0.7rem; font-weight: 600;">IANA</span>
+                        <span style="color: var(--muted); font-size: 0.8rem;">May 13 2026</span>
                     </div>
-
-                    <!-- Slot 3: faf-cli 8.14 and 8.15 -->
-                    <div style="background: white; border-radius: 12px; padding: 1.5rem; box-shadow: 0 4px 20px rgba(0,0,0,0.15);">
-                        <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
-                            <span style="background: var(--accent); color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 600;">RELEASE</span>
-                            <span style="color: var(--muted); font-size: 0.8rem;">Dec 2026</span>
-                        </div>
-                        <h3 style="color: var(--dark); font-size: 1.1rem; margin-bottom: 0.5rem;">The Every Stack and Every Command Editions</h3>
-                        <p style="color: var(--gray); font-size: 0.9rem; margin-bottom: 1rem;">faf-cli 8.14 and 8.15.</p>
-                        <div style="display: flex; flex-direction: column; gap: 0.5rem;">
-                            <a href="https://faf.one/blog/every-stack-every-command" style="color: #1a1a1a; font-size: 0.85rem; font-weight: 600; text-decoration: none;">Read more →</a>
-                            <a href="https://www.npmjs.com/package/faf-cli" style="color: var(--accent); font-size: 0.85rem; font-weight: 600; text-decoration: none;">View on npm →</a>
-                        </div>
+                    <h3 style="color: var(--dark); font-size: 1.05rem; margin-bottom: 0.4rem;">application/vnd.fafm+yaml</h3>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-bottom: 0.75rem;"><code>.fafm</code>: agent memory.</p>
+                    <a href="https://www.iana.org/assignments/media-types/application/vnd.fafm+yaml" style="color: var(--accent); font-size: 0.85rem; font-weight: 600; text-decoration: none; margin-right: 1rem;">IANA record →</a>
+                </div>
+                <div style="background: var(--white); border-radius: 12px; padding: 1.5rem; border: 1px solid var(--border);">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                        <span style="background: var(--dark); color: white; padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 0.7rem; font-weight: 600;">IANA</span>
+                        <span style="color: var(--muted); font-size: 0.8rem;">Jun 26 2026</span>
                     </div>
+                    <h3 style="color: var(--dark); font-size: 1.05rem; margin-bottom: 0.4rem;">application/vnd.fafa+yaml</h3>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-bottom: 0.75rem;"><code>.fafa</code>: agent capability, the business card.</p>
+                    <a href="https://www.iana.org/assignments/media-types/application/vnd.fafa+yaml" style="color: var(--accent); font-size: 0.85rem; font-weight: 600; text-decoration: none; margin-right: 1rem;">IANA record →</a>
+                </div>
+                <div style="background: var(--white); border-radius: 12px; padding: 1.5rem; border: 1px solid var(--border);">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                        <span style="background: var(--dark); color: white; padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 0.7rem; font-weight: 600;">IETF</span>
+                        <span style="color: var(--muted); font-size: 0.8rem;">Internet-Drafts</span>
+                    </div>
+                    <h3 style="color: var(--dark); font-size: 1.05rem; margin-bottom: 0.4rem;">draft-wolfe-faf-format and draft-wolfe-faf-agent</h3>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-bottom: 0.75rem;">The .faf format and FAFA, the declarative agent capability format.</p>
+                    <a href="https://datatracker.ietf.org/doc/draft-wolfe-faf-format/" style="color: var(--accent); font-size: 0.85rem; font-weight: 600; text-decoration: none; margin-right: 1rem;">Format draft →</a><a href="https://datatracker.ietf.org/doc/draft-wolfe-faf-agent/" style="color: var(--accent); font-size: 0.85rem; font-weight: 600; text-decoration: none; margin-right: 1rem;">Agent draft →</a>
+                </div>
+                <div style="background: var(--white); border-radius: 12px; padding: 1.5rem; border: 1px solid var(--border);">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                        <span style="background: var(--dark); color: white; padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 0.7rem; font-weight: 600;">ANTHROPIC</span>
+                        <span style="color: var(--muted); font-size: 0.8rem;">Oct 17 2025</span>
+                    </div>
+                    <h3 style="color: var(--dark); font-size: 1.05rem; margin-bottom: 0.4rem;">Anthropic MCP servers list #2759</h3>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-bottom: 0.75rem;">claude-faf-mcp, a solo developer&#x27;s server, merged by Anthropic.</p>
+                    <a href="https://github.com/modelcontextprotocol/servers/pull/2759" style="color: var(--accent); font-size: 0.85rem; font-weight: 600; text-decoration: none; margin-right: 1rem;">The merge →</a>
+                </div>
+                <div style="background: var(--white); border-radius: 12px; padding: 1.5rem; border: 1px solid var(--border);">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                        <span style="background: var(--dark); color: white; padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 0.7rem; font-weight: 600;">ZENODO</span>
+                        <span style="color: var(--muted); font-size: 0.8rem;">Preprints · DOI</span>
+                    </div>
+                    <h3 style="color: var(--dark); font-size: 1.05rem; margin-bottom: 0.4rem;">Three papers, citable by DOI</h3>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-bottom: 0.75rem;">The .faf whitepaper, .fafm (memory) and .fafa (agent identity), on Zenodo (CERN).</p>
+                    <a href="https://doi.org/10.5281/zenodo.18251362" style="color: var(--accent); font-size: 0.85rem; font-weight: 600; text-decoration: none; margin-right: 1rem;">.faf →</a><a href="https://doi.org/10.5281/zenodo.20348942" style="color: var(--accent); font-size: 0.85rem; font-weight: 600; text-decoration: none; margin-right: 1rem;">.fafm →</a><a href="https://doi.org/10.5281/zenodo.21951641" style="color: var(--accent); font-size: 0.85rem; font-weight: 600; text-decoration: none; margin-right: 1rem;">.fafa →</a>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- From the Blog -->
-    <section style="padding: 4rem 0; background: var(--bg-secondary);">
-        <div class="container">
-            <h2 class="section-title">From the Blog</h2>
-            <p class="section-subtitle">224 posts and counting on faf.one/blog</p>
-
-            <div style="max-width: 800px; margin: 2rem auto 0;">
-                <div style="display: flex; flex-direction: column; gap: 1rem;">
-                    <a href="https://faf.one/blog/two-hundred-fifty-thousand" style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.5rem; background: var(--white); border-radius: 8px; text-decoration: none; transition: border-color 0.3s; border: 1px solid var(--border);">
-                        <div style="display: flex; align-items: center; gap: 1rem;">
-                            <span style="background: #1a1a1a; color: white; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.7rem; font-weight: 600; white-space: nowrap;">MILESTONE</span>
-                            <span style="color: var(--dark); font-weight: 600; font-size: 0.95rem;">250,000 Downloads</span>
-                        </div>
-                        <span style="color: var(--muted); font-size: 0.8rem; white-space: nowrap;">Dec 8</span>
-                    </a>
-                    <a href="https://faf.one/blog/every-stack-every-command" style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.5rem; background: var(--white); border-radius: 8px; text-decoration: none; transition: border-color 0.3s; border: 1px solid var(--border);">
-                        <div style="display: flex; align-items: center; gap: 1rem;">
-                            <span style="background: var(--accent); color: white; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.7rem; font-weight: 600; white-space: nowrap;">RELEASE</span>
-                            <span style="color: var(--dark); font-weight: 600; font-size: 0.95rem;">The Every Stack and Every Command Editions</span>
-                        </div>
-                        <span style="color: var(--muted); font-size: 0.8rem; white-space: nowrap;">Dec 7</span>
-                    </a>
-                    <a href="https://faf.one/blog/shipped-this-week-2026-12-04" style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.5rem; background: var(--white); border-radius: 8px; text-decoration: none; transition: border-color 0.3s; border: 1px solid var(--border);">
-                        <div style="display: flex; align-items: center; gap: 1rem;">
-                            <span style="background: var(--accent); color: white; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.7rem; font-weight: 600; white-space: nowrap;">RELEASE</span>
-                            <span style="color: var(--dark); font-weight: 600; font-size: 0.95rem;">Shipped this Week — Dec 4, 2026</span>
-                        </div>
-                        <span style="color: var(--muted); font-size: 0.8rem; white-space: nowrap;">Dec 4</span>
-                    </a>
-                    <a href="https://faf.one/blog/mcp-same-bytes" style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.5rem; background: var(--white); border-radius: 8px; text-decoration: none; transition: border-color 0.3s; border: 1px solid var(--border);">
-                        <div style="display: flex; align-items: center; gap: 1rem;">
-                            <span style="background: var(--accent); color: white; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.7rem; font-weight: 600; white-space: nowrap;">RELEASE</span>
-                            <span style="color: var(--dark); font-weight: 600; font-size: 0.95rem;">The Same Bytes Edition — the MCP servers</span>
-                        </div>
-                        <span style="color: var(--muted); font-size: 0.8rem; white-space: nowrap;">Dec 3</span>
-                    </a>
-                    <a href="https://faf.one/blog/mcp-better-plugin-from-the-registry" style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.5rem; background: var(--white); border-radius: 8px; text-decoration: none; transition: border-color 0.3s; border: 1px solid var(--border);">
-                        <div style="display: flex; align-items: center; gap: 1rem;">
-                            <span style="background: var(--accent); color: white; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.7rem; font-weight: 600; white-space: nowrap;">RELEASE</span>
-                            <span style="color: var(--dark); font-weight: 600; font-size: 0.95rem;">A plugin from the registry</span>
-                        </div>
-                        <span style="color: var(--muted); font-size: 0.8rem; white-space: nowrap;">Dec 2</span>
-                    </a>
-                </div>
-
-                <div style="text-align: center; margin-top: 2rem;">
-                    <a href="https://faf.one/blog" style="color: var(--accent); font-weight: 600; text-decoration: none; font-size: 1rem;">View all 224 posts on faf.one/blog →</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Why FAF Exists Section -->
-    <section class="why-faf" id="why" style="padding: 5rem 0; background: var(--white);">
-        <div class="container">
-            <h2 class="section-title">Why FAF Exists</h2>
-            <p class="section-subtitle">The context problem that every developer faces</p>
-
-            <!-- Hero Image: Chaos to Clarity -->
-            <div style="margin: 3rem auto; max-width: 700px;">
-                <img src="hero-chaos-to-clarity.png" alt="Modern development chaos - React, Node, AWS, Claude, Git, Dependencies, Errors, Stress - unified by .faf Project DNA for ANY AI" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.15);">
-            </div>
-
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 3rem;">
-                <div style="padding: 1.5rem; border-left: 4px solid #ff6b6b;">
-                    <h3 style="color: var(--dark); margin-bottom: 0.75rem; font-size: 1.1rem;">AI Tools Don't Share Context</h3>
-                    <p style="color: var(--gray); font-size: 0.95rem;">Claude doesn't know what you told Gemini. Cursor doesn't know your ChatGPT history. Every tool starts from zero.</p>
-                </div>
-                <div style="padding: 1.5rem; border-left: 4px solid #ff6b6b;">
-                    <h3 style="color: var(--dark); margin-bottom: 0.75rem; font-size: 1.1rem;">You Re-Explain Everything</h3>
-                    <p style="color: var(--gray); font-size: 0.95rem;">Stack, conventions, architecture, rules. Every session. Every tool. The same context, typed again and again.</p>
-                </div>
-                <div style="padding: 1.5rem; border-left: 4px solid #ff6b6b;">
-                    <h3 style="color: var(--dark); margin-bottom: 0.75rem; font-size: 1.1rem;">Context Drift is Silent</h3>
-                    <p style="color: var(--gray); font-size: 0.95rem;">CLAUDE.md says one thing. Your team's mental model says another. No single source of truth.</p>
-                </div>
-            </div>
-
-            <div style="margin-top: 3rem; padding: 2rem; background: var(--bg-secondary); border-radius: 12px; text-align: center;">
-                <p style="color: var(--accent); font-weight: 600; font-size: 1.1rem; margin-bottom: 0.5rem;">The Solution</p>
-                <p style="color: var(--dark); font-size: 1.25rem; font-weight: 600;">One format. Authored once, read by the AI tools you use.</p>
-                <div style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; margin-top: 1.5rem;">
-                    <div>
-                        <p style="color: #ff6b6b; font-size: 0.85rem; margin: 0;">Before</p>
-                        <p style="color: var(--dark); font-size: 1.25rem; font-weight: bold; margin: 0;">Re-explained</p>
-                        <p style="color: var(--muted); font-size: 0.8rem; margin: 0;">every session, every tool</p>
-                    </div>
-                    <div style="font-size: 2rem; color: var(--muted); align-self: center;">→</div>
-                    <div>
-                        <p style="color: var(--accent); font-size: 0.85rem; margin: 0;">After .faf</p>
-                        <p style="color: var(--dark); font-size: 1.25rem; font-weight: bold; margin: 0;">One source of truth</p>
-                        <p style="color: var(--muted); font-size: 0.8rem; margin: 0;">read by any AI tool</p>
-                    </div>
-                </div>
-            </div>
-
-            <blockquote style="margin: 3rem auto 0; max-width: 600px; text-align: center; padding: 1.5rem; border: none;">
-                <p style="color: var(--dark); font-size: 1.1rem; font-style: italic; margin-bottom: 0.5rem;">"package.json wasn't built for this, .faf was."</p>
-                <p style="color: var(--dark); font-size: 1rem; font-style: italic; margin-bottom: 0.75rem;">"package.json gives me a list of dependencies, .faf shows me how to use them."</p>
-                <cite style="color: var(--muted); font-size: 0.85rem;">— .faf Inventor + Claude Code</cite>
-            </blockquote>
-        </div>
-    </section>
-
-    <!-- How It Works Section -->
-    <section class="how-it-works" id="how-it-works" style="padding: 5rem 0; background: var(--bg-secondary);">
-        <div class="container">
-            <h2 class="section-title">How It Works</h2>
-            <p class="section-subtitle">.faf sits at the center. One source, written out to the file each AI tool reads.</p>
-
-            <!-- Hub Diagram -->
-            <div style="display: flex; justify-content: center; align-items: center; gap: 1rem; flex-wrap: wrap; margin: 3rem 0;">
-                <div style="background: #FF6B35; color: white; padding: 1rem 1.5rem; border-radius: 8px; font-weight: 600;">CLAUDE.md</div>
-                <span style="font-size: 1.5rem; color: var(--muted);">←</span>
-                <div style="background: var(--dark); color: white; padding: 1rem 1.5rem; border-radius: 8px; font-weight: 600; border: 2px solid var(--accent);">.faf</div>
-                <span style="font-size: 1.5rem; color: var(--muted);">→</span>
-                <div style="background: #00D4D4; color: var(--dark); padding: 1rem 1.5rem; border-radius: 8px; font-weight: 600;">AGENTS.md</div>
-            </div>
-            <div style="display: flex; justify-content: center; margin-bottom: 2rem;">
-                <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
-                    <span style="font-size: 1.5rem; color: var(--muted);">↓</span>
-                    <div style="background: var(--accent); color: white; padding: 1rem 1.5rem; border-radius: 8px; font-weight: 600;">GEMINI.md · .cursorrules · Copilot</div>
-                </div>
-            </div>
-            <p style="text-align: center; color: var(--gray); max-width: 600px; margin: 0 auto;">Your project DNA travels with you regardless of which AI you use.</p>
-
-            <!-- Real Screenshot -->
-            <div style="margin: 3rem auto; max-width: 500px; text-align: center;">
-                <img src="project-faf-SML-screenshot.png" alt="project.faf file sitting alongside package.json and README.md in a project directory" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-                <p style="color: var(--muted); font-size: 0.85rem; margin-top: 1rem;">project.faf sits alongside package.json and README.md</p>
-            </div>
-
-            <!-- Compatible With Logos -->
-            <div style="margin-top: 3rem; text-align: center;">
-                <p style="color: var(--muted); font-size: 0.9rem; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 0.1em;">Compatible With</p>
-                <div style="display: flex; justify-content: center; align-items: center; gap: 1.5rem; flex-wrap: wrap;">
-                    <span style="font-size: 1rem; font-weight: 600; color: var(--gray); padding: 0.5rem 1rem; background: var(--white); border-radius: 8px; border: 1px solid var(--border);">Claude</span>
-                    <span style="font-size: 1rem; font-weight: 600; color: var(--gray); padding: 0.5rem 1rem; background: var(--white); border-radius: 8px; border: 1px solid var(--border);">Cursor</span>
-                    <span style="font-size: 1rem; font-weight: 600; color: var(--gray); padding: 0.5rem 1rem; background: var(--white); border-radius: 8px; border: 1px solid var(--border);">Codex</span>
-                    <span style="font-size: 1rem; font-weight: 600; color: var(--gray); padding: 0.5rem 1rem; background: var(--white); border-radius: 8px; border: 1px solid var(--border);">Copilot</span>
-                    <span style="font-size: 1rem; font-weight: 600; color: var(--gray); padding: 0.5rem 1rem; background: var(--white); border-radius: 8px; border: 1px solid var(--border);">Goose</span>
-                    <span style="font-size: 1rem; font-weight: 600; color: var(--gray); padding: 0.5rem 1rem; background: var(--white); border-radius: 8px; border: 1px solid var(--border);">OpenCode</span>
-                    <span style="font-size: 1rem; font-weight: 600; color: var(--gray); padding: 0.5rem 1rem; background: var(--white); border-radius: 8px; border: 1px solid var(--border);">Warp</span>
-                    <span style="font-size: 1rem; font-weight: 600; color: var(--gray); padding: 0.5rem 1rem; background: var(--white); border-radius: 8px; border: 1px solid var(--border);">Grok</span>
-                    <span style="font-size: 1rem; font-weight: 600; color: var(--gray); padding: 0.5rem 1rem; background: var(--white); border-radius: 8px; border: 1px solid var(--border);">Gemini</span>
-                    <span style="font-size: 1rem; font-weight: 600; color: var(--gray); padding: 0.5rem 1rem; background: var(--white); border-radius: 8px; border: 1px solid var(--border);">Chrome</span>
-                </div>
-            </div>
-
-                    </div>
-    </section>
-
-    <!-- Specification Preview Section -->
-    <section class="spec-preview" id="spec" style="padding: 5rem 0; background: var(--white);">
-        <div class="container">
-            <h2 class="section-title">The Format</h2>
-            <p class="section-subtitle">YAML-based project DNA that AI tools can read</p>
-
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 2rem; max-width: 1000px; margin-left: auto; margin-right: auto;">
-                <!-- Code Example -->
-                <div style="background: var(--dark); border-radius: 12px; overflow: hidden;">
-                    <div style="background: #2a2a2a; padding: 0.75rem 1rem; display: flex; align-items: center; gap: 0.5rem;">
-                        <span style="width: 12px; height: 12px; border-radius: 50%; background: #ff5f56;"></span>
-                        <span style="width: 12px; height: 12px; border-radius: 50%; background: #ffbd2e;"></span>
-                        <span style="width: 12px; height: 12px; border-radius: 50%; background: #00aa55;"></span>
-                        <span style="color: #888; font-size: 0.85rem; margin-left: 0.5rem;">project.faf</span>
-                    </div>
-                    <pre style="color: #e0e0e0; padding: 1.5rem; margin: 0; font-family: 'Monaco', 'Menlo', monospace; font-size: 0.85rem; line-height: 1.6; overflow-x: auto;"><code><span style="color: #7ec699;">faf_version</span>: <span style="color: #f5ab35;">&quot;3.0&quot;</span>
-<span style="color: #7ec699;">project</span>:
-  <span style="color: #7ec699;">name</span>: <span style="color: #ce9178;">invoice-app</span>
-  <span style="color: #7ec699;">goal</span>: <span style="color: #ce9178;">Send, track and chase invoices</span>
-  <span style="color: #7ec699;">main_language</span>: <span style="color: #ce9178;">TypeScript</span>
-
-<span style="color: #7ec699;">stack</span>:
-  <span style="color: #7ec699;">frontend</span>: <span style="color: #ce9178;">Next.js</span>
-  <span style="color: #7ec699;">database</span>: <span style="color: #ce9178;">PostgreSQL</span>
-  <span style="color: #7ec699;">hosting</span>: <span style="color: #ce9178;">Cloudflare</span>
-
-<span style="color: #7ec699;">human_context</span>:
-  <span style="color: #7ec699;">who</span>: <span style="color: #ce9178;">Freelancers and small studios</span>
-  <span style="color: #7ec699;">what</span>: <span style="color: #ce9178;">Invoices that get paid</span>
-  <span style="color: #7ec699;">why</span>: <span style="color: #ce9178;">Spreadsheets lose payments</span></code></pre>
-                </div>
-
-                <!-- Key Points -->
-                <div style="display: flex; flex-direction: column; justify-content: center; gap: 1.5rem;">
-                                        <div>
-                        <h3 style="color: var(--dark); margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
-                            <span style="color: var(--accent);">01</span> Human-Readable
-                        </h3>
-                        <p style="color: var(--gray); font-size: 0.95rem;">YAML format that developers can read and write. No special tooling required.</p>
-                    </div>
-                    <div>
-                        <h3 style="color: var(--dark); margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
-                            <span style="color: var(--accent);">02</span> AI-Optimized
-                        </h3>
-                        <p style="color: var(--gray); font-size: 0.95rem;">Named fields, so an AI reads the facts instead of inferring them from prose.</p>
-                    </div>
-                    <div>
-                        <h3 style="color: var(--dark); margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
-                            <span style="color: var(--accent);">03</span> Version-Controlled
-                        </h3>
-                        <p style="color: var(--gray); font-size: 0.95rem;">Lives in your repo next to package.json. Changes are reviewed and tracked like code.</p>
-                    </div>
-                    <a href="https://datatracker.ietf.org/doc/draft-wolfe-faf-format/" class="btn btn-primary" style="width: fit-content;">Specification (Internet-Draft)</a>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Who Uses FAF / Adopters Section -->
-    <section class="adopters" id="adopters" style="padding: 5rem 0; background: var(--bg-secondary);">
-        <div class="container">
-            <h2 class="section-title">Adoption</h2>
-            <p class="section-subtitle">Official implementations and ecosystem reach</p>
-
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 3rem;">
-                <!-- Official Implementations -->
-                <div style="background: var(--white); padding: 2rem; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
-                    <h3 style="color: var(--accent); margin-bottom: 1.5rem; font-size: 1rem; text-transform: uppercase; letter-spacing: 0.05em;">Official Implementations</h3>
-                    <div style="display: flex; flex-direction: column; gap: 1rem;">
-                        <div style="display: flex; align-items: center; gap: 1rem;">
-                            <span style="background: var(--dark); color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 600;">MCP</span>
-                            <div>
-                                <a href="https://www.npmjs.com/package/claude-faf-mcp" style="color: var(--dark); font-weight: 600; text-decoration: none;">claude-faf-mcp</a>
-                                <p style="color: var(--muted); font-size: 0.85rem; margin: 0;">Anthropic MCP servers list #2759 (Oct 2025)</p>
-                            </div>
-                        </div>
-                        <div style="display: flex; align-items: center; gap: 1rem;">
-                            <span style="background: var(--dark); color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 600;">MCP</span>
-                            <div>
-                                <a href="https://www.npmjs.com/package/grok-faf-mcp" style="color: var(--dark); font-weight: 600; text-decoration: none;">grok-faf-mcp</a>
-                                <p style="color: var(--muted); font-size: 0.85rem; margin: 0;">MCP server for xAI Grok</p>
-                            </div>
-                        </div>
-                        <div style="display: flex; align-items: center; gap: 1rem;">
-                            <span style="background: var(--dark); color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 600;">MCP</span>
-                            <div>
-                                <a href="https://pypi.org/project/gemini-faf-mcp/" style="color: var(--dark); font-weight: 600; text-decoration: none;">gemini-faf-mcp</a>
-                                <p style="color: var(--muted); font-size: 0.85rem; margin: 0;">Google Gemini MCP (PyPI)</p>
-                            </div>
-                        </div>
-                        <div style="display: flex; align-items: center; gap: 1rem;">
-                            <span style="background: var(--dark); color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 600;">CLI</span>
-                            <div>
-                                <a href="https://www.npmjs.com/package/faf-cli" style="color: var(--dark); font-weight: 600; text-decoration: none;">faf-cli</a>
-                                <p style="color: var(--muted); font-size: 0.85rem; margin: 0;">npm + Homebrew</p>
-                            </div>
-                        </div>
-                        <div style="display: flex; align-items: center; gap: 1rem;">
-                            <span style="background: var(--dark); color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 600;">SDK</span>
-                            <div>
-                                <a href="https://www.npmjs.com/package/mcpaas" style="color: var(--dark); font-weight: 600; text-decoration: none;">mcpaas</a>
-                                <p style="color: var(--muted); font-size: 0.85rem; margin: 0;">MCPaaS SDK — typed TypeScript client</p>
-                            </div>
-                        </div>
-                        <div style="display: flex; align-items: center; gap: 1rem;">
-                            <span style="background: var(--dark); color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 600;">EXT</span>
-                            <div>
-                                <a href="https://chromewebstore.google.com/detail/lnecebepmpjpilldfmndnaofbfjkjlkm" style="color: var(--dark); font-weight: 600; text-decoration: none;">Chrome Extension</a>
-                                <p style="color: var(--muted); font-size: 0.85rem; margin: 0;">Agent Discovery Check · is a site or repo ready for AI agents?</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- By the Numbers -->
-                <div style="background: var(--white); padding: 2rem; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
-                    <h3 style="color: var(--accent); margin-bottom: 1.5rem; font-size: 1rem; text-transform: uppercase; letter-spacing: 0.05em;">By the Numbers</h3>
-                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
-                        <div style="text-align: center;">
-                            <p style="color: var(--dark); font-size: 1.75rem; font-weight: bold; margin: 0;">250K+</p>
-                            <p style="color: var(--muted); font-size: 0.8rem; margin: 0;">Downloads</p>
-                        </div>
-                        <div style="text-align: center;">
-                            <p style="color: var(--dark); font-size: 1.75rem; font-weight: bold; margin: 0;">36</p>
-                            <p style="color: var(--muted); font-size: 0.8rem; margin: 0;">Packages</p>
-                        </div>
-                        <div style="text-align: center;">
-                            <p style="color: var(--dark); font-size: 1.75rem; font-weight: bold; margin: 0;">3</p>
-                            <p style="color: var(--muted); font-size: 0.8rem; margin: 0;">Registries</p>
-                        </div>
-                        <div style="text-align: center;">
-                            <p style="color: var(--dark); font-size: 1.75rem; font-weight: bold; margin: 0;">3,000+</p>
-                            <p style="color: var(--muted); font-size: 0.8rem; margin: 0;">Tests passing (faf-cli)</p>
-                        </div>
-                    </div>
-                    <p style="color: var(--muted); font-size: 0.8rem; margin-top: 1.25rem; font-style: italic; border-top: 1px solid var(--border); padding-top: 1rem;">.faf is a config file — developers use it, they don't announce it. Downloads are the signal.</p>
-                </div>
-
-                <!-- Stats -->
-                <div style="background: var(--white); padding: 2rem; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
-                    <h3 style="color: var(--accent); margin-bottom: 1.5rem; font-size: 1rem; text-transform: uppercase; letter-spacing: 0.05em;">Validation</h3>
-                    <div style="display: flex; flex-direction: column; gap: 1.5rem;">
-                        <div>
-                            <p style="color: var(--dark); font-size: 2rem; font-weight: bold; margin: 0;">3</p>
-                            <p style="color: var(--muted); font-size: 0.85rem; margin: 0;">IANA-registered media types</p>
-                        </div>
-                        <div>
-                            <p style="color: var(--dark); font-size: 2rem; font-weight: bold; margin: 0;">IETF</p>
-                            <p style="color: var(--muted); font-size: 0.85rem; margin: 0;"><a href="https://datatracker.ietf.org/doc/draft-wolfe-faf-format/" style="color: inherit;">Internet-Draft</a> for the format</p>
-                        </div>
-                    </div>
-                    <div style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border);">
-                        <p style="color: var(--gray); font-size: 0.85rem; margin: 0.25rem 0 0;">Persistent project context that lives in your repo.</p>
-                    </div>
-                </div>
-            </div>
-
-            <p style="text-align: center; margin-top: 2rem; color: var(--muted); font-size: 0.9rem;">Using FAF? <a href="mailto:team@faf.one" style="color: var(--accent);">Let us know</a> to be featured here.</p>
+            <p style="text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 2rem;">IANA registrant for all three types: James Wolfe. Change controller: James Wolfe (.faf), FAF Foundation (.fafm, .fafa).</p>
         </div>
     </section>
 
@@ -1179,309 +876,6 @@
                     <h3>Community Driven</h3>
                     <p>Evolution of the format is guided by real-world usage from the developers and tool makers who use FAF.</p>
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Integrate Section -->
-    <section class="integrate" id="integrate" style="padding: 5rem 0; background: var(--dark); color: var(--white);">
-        <div class="container">
-            <h2 class="section-title" style="color: var(--white);">Add FAF to Your Tool</h2>
-            <p class="section-subtitle" style="color: rgba(255,255,255,0.8);">Three paths to FAF integration</p>
-
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 3rem;">
-                <!-- Path 1: Read -->
-                <div style="background: rgba(255,255,255,0.05); border-radius: 12px; padding: 2rem; border: 1px solid rgba(255,255,255,0.1);">
-                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
-                        <span style="background: var(--accent); color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold;">1</span>
-                        <h3 style="color: var(--accent-bright); margin: 0;">Read .faf Files</h3>
-                    </div>
-                    <p style="color: rgba(255,255,255,0.8); margin-bottom: 1.5rem; font-size: 0.95rem;">Parse project.faf to understand project context. Standard YAML - use any parser.</p>
-                    <pre style="background: rgba(0,0,0,0.3); padding: 1rem; border-radius: 8px; font-size: 0.8rem; overflow-x: auto; margin: 0;"><code style="color: #7ec699;">import yaml
-
-with open('project.faf') as f:
-    context = yaml.safe_load(f)
-
-# Your AI now knows:
-# - Project stack
-# - What it is and who it's for
-# - Commands and key files</code></pre>
-                </div>
-
-                <!-- Path 2: Generate -->
-                <div style="background: rgba(255,255,255,0.05); border-radius: 12px; padding: 2rem; border: 1px solid rgba(255,255,255,0.1);">
-                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
-                        <span style="background: var(--accent); color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold;">2</span>
-                        <h3 style="color: var(--accent-bright); margin: 0;">Generate .faf Files</h3>
-                    </div>
-                    <p style="color: rgba(255,255,255,0.8); margin-bottom: 1.5rem; font-size: 0.95rem;">Analyze a codebase and output project.faf. Auto-detect stack, frameworks, patterns.</p>
-                    <pre style="background: rgba(0,0,0,0.3); padding: 1rem; border-radius: 8px; font-size: 0.8rem; overflow-x: auto; margin: 0;"><code style="color: #7ec699;"># Use faf-cli for reference
-npx faf-cli init
-
-# Or build your own detector
-# following the FAF spec schema</code></pre>
-                </div>
-
-                <!-- Path 3: Export -->
-                <div style="background: rgba(255,255,255,0.05); border-radius: 12px; padding: 2rem; border: 1px solid rgba(255,255,255,0.1);">
-                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
-                        <span style="background: var(--accent); color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold;">3</span>
-                        <h3 style="color: var(--accent-bright); margin: 0;">Export to Formats</h3>
-                    </div>
-                    <p style="color: rgba(255,255,255,0.8); margin-bottom: 1.5rem; font-size: 0.95rem;">Write .faf out to the file each tool reads: CLAUDE.md, AGENTS.md, GEMINI.md, .cursorrules, Copilot instructions.</p>
-                    <pre style="background: rgba(0,0,0,0.3); padding: 1rem; border-radius: 8px; font-size: 0.8rem; overflow-x: auto; margin: 0;"><code style="color: #7ec699;"># With faf-cli
-faf sync     # → CLAUDE.md
-faf export   # → AGENTS.md, .cursorrules,
-             #   GEMINI.md, Copilot</code></pre>
-                </div>
-            </div>
-
-            <div style="text-align: center; margin-top: 3rem;">
-                <p style="color: rgba(255,255,255,0.6); margin-bottom: 1rem;">Building an AI tool? We want to help.</p>
-                <a href="mailto:team@faf.one" class="btn btn-secondary" style="border-color: var(--accent-bright); color: var(--accent-bright);">Contact for Integration Support</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Audience Section -->
-    <section class="audience" id="audience" style="padding: 5rem 0; background: var(--bg-secondary);">
-        <div class="container">
-            <h2 class="section-title">Who It's For</h2>
-            <p class="section-subtitle">One format, many use cases</p>
-
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 2rem;">
-                <div style="background: var(--white); padding: 2rem; border-radius: 12px; text-align: center; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
-                    <div style="width: 60px; height: 60px; background: var(--accent); border-radius: 12px; margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center;">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l2-2v-3"/><path d="M8 18l-2-2v-3"/><rect x="3" y="4" width="18" height="8" rx="2"/><path d="M10 4v8"/><path d="M14 4v8"/></svg>
-                    </div>
-                    <h3 style="color: var(--dark); margin-bottom: 0.5rem;">For Developers</h3>
-                    <p style="color: var(--gray); font-size: 0.95rem;">Write your project DNA once. Export to CLAUDE.md, AGENTS.md, GEMINI.md and the other agent files. The same context in every session.</p>
-                </div>
-                <div style="background: var(--white); padding: 2rem; border-radius: 12px; text-align: center; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
-                    <div style="width: 60px; height: 60px; background: var(--accent); border-radius: 12px; margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center;">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
-                    </div>
-                    <h3 style="color: var(--dark); margin-bottom: 0.5rem;">For AI Agents</h3>
-                    <p style="color: var(--gray); font-size: 0.95rem;">Read project.faf at the start of a session and begin with the project's facts: what it is, who it's for, its stack and commands. IANA-registered, with SDKs in TypeScript, Python, and Rust.</p>
-                </div>
-                <div style="background: var(--white); padding: 2rem; border-radius: 12px; text-align: center; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
-                    <div style="width: 60px; height: 60px; background: var(--accent); border-radius: 12px; margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center;">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                    </div>
-                    <h3 style="color: var(--dark); margin-bottom: 0.5rem;">For Teams</h3>
-                    <p style="color: var(--gray); font-size: 0.95rem;">Version-controlled project context. New developers and new AI sessions start from the same facts.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Resources Section -->
-    <section class="resources" id="resources">
-        <div class="container">
-            <h2 class="section-title">Resources</h2>
-            <p class="section-subtitle">Official SDKs, specifications, and tools</p>
-
-            <div class="resources-grid">
-                <div class="resource-card">
-                    <h4>📄 Format Specification</h4>
-                    <p>The official FAF specification document with examples and validation rules.</p>
-                    <a href="https://datatracker.ietf.org/doc/draft-wolfe-faf-format/" class="resource-link">Read Specification →</a>
-                </div>
-                <div class="resource-card">
-                    <h4>📚 Academic Whitepaper</h4>
-                    <p>Preprint on Zenodo (CERN), citable by DOI: 10.5281/zenodo.18251362</p>
-                    <a href="https://doi.org/10.5281/zenodo.18251362" class="resource-link">Read on Zenodo →</a>
-                </div>
-                <div class="resource-card">
-                    <h4>📰 Press Release</h4>
-                    <p>Overview of FAF format, the problem it solves, and adoption status.</p>
-                    <a href="https://faf.one/press-release" class="resource-link">Read Press Release →</a>
-                </div>
-                <div class="resource-card">
-                    <h4>🦀 Rust SDK</h4>
-                    <p>Rust implementation of the .faf format. Published on crates.io.</p>
-                    <a href="https://crates.io/crates/faf-rust-sdk" class="resource-link">View on crates.io →</a>
-                </div>
-                <div class="resource-card">
-                    <h4>🐍 Python SDK</h4>
-                    <p>Python implementation with validation. Published on PyPI.</p>
-                    <a href="https://pypi.org/project/faf-python-sdk" class="resource-link">View on PyPI →</a>
-                </div>
-                <div class="resource-card">
-                    <h4>📦 TypeScript SDK</h4>
-                    <p>Official TypeScript/JavaScript implementation via FAF CLI.</p>
-                    <a href="https://www.npmjs.com/package/faf-cli" class="resource-link">View on npm →</a>
-                </div>
-                <div class="resource-card">
-                    <h4>🔧 Claude MCP Server</h4>
-                    <p>MCP server for Claude. Merged by Anthropic into its MCP servers list, Oct 2025 (#2759).</p>
-                    <a href="https://www.npmjs.com/package/claude-faf-mcp" class="resource-link">View on npm →</a>
-                </div>
-                <div class="resource-card">
-                    <h4>🚀 Grok MCP Server</h4>
-                    <p>MCP server for xAI Grok. Published on npm.</p>
-                    <a href="https://www.npmjs.com/package/grok-faf-mcp" class="resource-link">View on npm →</a>
-                </div>
-                <div class="resource-card">
-                    <h4>💎 Gemini MCP Server</h4>
-                    <p>MCP server for Google Gemini. Published on PyPI.</p>
-                    <a href="https://pypi.org/project/gemini-faf-mcp/" class="resource-link">View on PyPI →</a>
-                </div>
-                <div class="resource-card">
-                    <h4>⚡ MCPaaS</h4>
-                    <p>MCP as a Service — The Endpoint for Context.</p>
-                    <a href="https://mcpaas.live" class="resource-link">Visit mcpaas.live →</a>
-                </div>
-                <div class="resource-card">
-                    <h4>💻 CLI Tool</h4>
-                    <p>Command-line interface for creating and validating FAF files.</p>
-                    <a href="https://github.com/Wolfe-Jam/faf-cli" class="resource-link">View faf-cli on GitHub →</a>
-                </div>
-            </div>
-            <p style="text-align: center; margin-top: 2rem;"><a href="https://faf.one/links" style="color: var(--accent); font-weight: 600; text-decoration: none;">Every FAF link in one place: faf.one/links →</a></p>
-        </div>
-    </section>
-
-    <!-- Ecosystem Section -->
-    <section style="padding: 5rem 0; background: var(--bg-secondary);">
-        <div class="container">
-            <h2 class="section-title">Ecosystem</h2>
-            <p class="section-subtitle">36 packages across 3 registries</p>
-
-            <!-- Star CTA -->
-            <div style="text-align: center; margin-bottom: 3rem;">
-                <a href="https://github.com/Wolfe-Jam/faf-cli" style="display: inline-flex; align-items: center; gap: 0.5rem; background: var(--dark); color: white; padding: 0.75rem 1.5rem; border-radius: 8px; text-decoration: none; font-weight: 600; transition: background 0.3s;">
-                    <svg width="18" height="18" viewBox="0 0 16 16" fill="#FFD700"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25z"/></svg>
-                    Star faf-cli on GitHub
-                </a>
-                <p style="color: var(--muted); font-size: 0.85rem; margin-top: 0.75rem;">The CLI that started it all</p>
-            </div>
-
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
-
-                <!-- MCP Servers -->
-                <div style="background: var(--white); padding: 2rem; border-radius: 12px; border-top: 4px solid var(--accent);">
-                    <h3 style="color: var(--dark); margin-bottom: 1.5rem; font-size: 1rem; text-transform: uppercase; letter-spacing: 0.05em;">MCP Servers</h3>
-                    <div style="display: flex; flex-direction: column; gap: 1.25rem;">
-                        <div>
-                            <div style="display: flex; justify-content: space-between; align-items: center;">
-                                <a href="https://github.com/Wolfe-Jam/claude-faf-mcp" style="color: var(--dark); font-weight: 600; text-decoration: none;">claude-faf-mcp</a>
-                                <span style="color: var(--muted); font-size: 0.75rem;">npm</span>
-                            </div>
-                            <p style="color: var(--muted); font-size: 0.8rem; margin: 0.25rem 0 0;">Anthropic MCP servers list #2759 (Oct 2025)</p>
-                        </div>
-                        <div>
-                            <div style="display: flex; justify-content: space-between; align-items: center;">
-                                <a href="https://github.com/Wolfe-Jam/grok-faf-mcp" style="color: var(--dark); font-weight: 600; text-decoration: none;">grok-faf-mcp</a>
-                                <span style="color: var(--muted); font-size: 0.75rem;">npm</span>
-                            </div>
-                            <p style="color: var(--muted); font-size: 0.8rem; margin: 0.25rem 0 0;">MCP server for xAI Grok</p>
-                        </div>
-                        <div>
-                            <div style="display: flex; justify-content: space-between; align-items: center;">
-                                <a href="https://github.com/Wolfe-Jam/gemini-faf-mcp" style="color: var(--dark); font-weight: 600; text-decoration: none;">gemini-faf-mcp</a>
-                                <span style="color: var(--muted); font-size: 0.75rem;">PyPI</span>
-                            </div>
-                            <p style="color: var(--muted); font-size: 0.8rem; margin: 0.25rem 0 0;">Google Gemini MCP</p>
-                        </div>
-                        <div>
-                            <div style="display: flex; justify-content: space-between; align-items: center;">
-                                <a href="https://github.com/Wolfe-Jam/faf-mcp" style="color: var(--dark); font-weight: 600; text-decoration: none;">faf-mcp</a>
-                                <span style="color: var(--muted); font-size: 0.75rem;">npm</span>
-                            </div>
-                            <p style="color: var(--muted); font-size: 0.8rem; margin: 0.25rem 0 0;">Core FAF MCP server</p>
-                        </div>
-                        <div>
-                            <div style="display: flex; justify-content: space-between; align-items: center;">
-                                <span style="color: var(--dark); font-weight: 600;">WJTTC</span>
-                                <span style="color: var(--muted); font-size: 0.75rem;">npm</span>
-                            </div>
-                            <p style="color: var(--muted); font-size: 0.8rem; margin: 0.25rem 0 0;">MCP server certification</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- CLI & SDKs -->
-                <div style="background: var(--white); padding: 2rem; border-radius: 12px; border-top: 4px solid #FF6B35;">
-                    <h3 style="color: var(--dark); margin-bottom: 1.5rem; font-size: 1rem; text-transform: uppercase; letter-spacing: 0.05em;">CLI & SDKs</h3>
-                    <div style="display: flex; flex-direction: column; gap: 1.25rem;">
-                        <div>
-                            <div style="display: flex; justify-content: space-between; align-items: center;">
-                                <a href="https://github.com/Wolfe-Jam/faf-cli" style="color: var(--dark); font-weight: 600; text-decoration: none;">faf-cli</a>
-                                <span style="color: var(--muted); font-size: 0.75rem;">npm + Homebrew</span>
-                            </div>
-                            <p style="color: var(--muted); font-size: 0.8rem; margin: 0.25rem 0 0;">Universal CLI</p>
-                        </div>
-                        <div>
-                            <div style="display: flex; justify-content: space-between; align-items: center;">
-                                <a href="https://github.com/Wolfe-Jam/mcpaas-sdk" style="color: var(--dark); font-weight: 600; text-decoration: none;">mcpaas</a>
-                                <span style="color: var(--muted); font-size: 0.75rem;">npm</span>
-                            </div>
-                            <p style="color: var(--muted); font-size: 0.8rem; margin: 0.25rem 0 0;">MCPaaS SDK — typed TypeScript client</p>
-                        </div>
-                        <div>
-                            <div style="display: flex; justify-content: space-between; align-items: center;">
-                                <a href="https://github.com/Wolfe-Jam/faf-rust" style="color: var(--dark); font-weight: 600; text-decoration: none;">faf-rust-sdk</a>
-                                <span style="color: var(--muted); font-size: 0.75rem;">crates.io</span>
-                            </div>
-                            <p style="color: var(--muted); font-size: 0.8rem; margin: 0.25rem 0 0;">Rust SDK</p>
-                        </div>
-                        <div>
-                            <div style="display: flex; justify-content: space-between; align-items: center;">
-                                <a href="https://github.com/Wolfe-Jam/faf-python-sdk" style="color: var(--dark); font-weight: 600; text-decoration: none;">faf-python-sdk</a>
-                                <span style="color: var(--muted); font-size: 0.75rem;">PyPI</span>
-                            </div>
-                            <p style="color: var(--muted); font-size: 0.8rem; margin: 0.25rem 0 0;">Python SDK with validation</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Infrastructure -->
-                <div style="background: var(--white); padding: 2rem; border-radius: 12px; border-top: 4px solid var(--dark);">
-                    <h3 style="color: var(--dark); margin-bottom: 1.5rem; font-size: 1rem; text-transform: uppercase; letter-spacing: 0.05em;">Infrastructure</h3>
-                    <div style="display: flex; flex-direction: column; gap: 1.25rem;">
-                        <div>
-                            <div style="display: flex; justify-content: space-between; align-items: center;">
-                                <a href="https://mcpaas.live" style="color: var(--dark); font-weight: 600; text-decoration: none;">MCPaaS</a>
-                                <span style="color: var(--muted); font-size: 0.75rem;">Cloudflare</span>
-                            </div>
-                            <p style="color: var(--muted); font-size: 0.8rem; margin: 0.25rem 0 0;">MCP as a Service — The Endpoint for Context</p>
-                        </div>
-                        <div>
-                            <div style="display: flex; justify-content: space-between; align-items: center;">
-                                <a href="https://www.npmjs.com/package/faf-wasm-sdk" style="color: var(--dark); font-weight: 600; text-decoration: none;">faf-wasm-sdk</a>
-                                <span style="color: var(--muted); font-size: 0.75rem;">npm</span>
-                            </div>
-                            <p style="color: var(--muted); font-size: 0.8rem; margin: 0.25rem 0 0;">Parse and score .faf in the browser</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Registry stats -->
-            <div style="display: flex; justify-content: center; gap: 3rem; flex-wrap: wrap; margin-top: 3rem; padding: 1.5rem; background: var(--white); border-radius: 12px;">
-                <div style="text-align: center;">
-                    <a href="https://www.npmjs.com/~wolfe-jam" style="text-decoration: none;">
-                        <p style="color: #cb3837; font-weight: bold; font-size: 1.5rem; margin: 0;">~233K</p>
-                        <p style="color: var(--muted); font-size: 0.8rem; margin: 0;">npm</p>
-                    </a>
-                </div>
-                <div style="text-align: center;">
-                    <a href="https://pypi.org/user/wolfe-jam/" style="text-decoration: none;">
-                        <p style="color: #3775A9; font-weight: bold; font-size: 1.5rem; margin: 0;">~13.6K</p>
-                        <p style="color: var(--muted); font-size: 0.8rem; margin: 0;">PyPI</p>
-                    </a>
-                </div>
-                <div style="text-align: center;">
-                    <a href="https://crates.io/users/Wolfe-Jam" style="text-decoration: none;">
-                        <p style="color: #E57324; font-weight: bold; font-size: 1.5rem; margin: 0;">~4.7K</p>
-                        <p style="color: var(--muted); font-size: 0.8rem; margin: 0;">crates.io</p>
-                    </a>
-                </div>
-            </div>
-
-            <div style="text-align: center; margin-top: 2rem;">
-                <a href="https://faf.one/downloads" style="color: var(--accent); font-weight: 600; text-decoration: none;">Full breakdown on faf.one/downloads →</a>
             </div>
         </div>
     </section>
@@ -1769,6 +1163,41 @@ faf export   # → AGENTS.md, .cursorrules,
         </div>
     </section>
 
+    <!-- Where to Go -->
+    <section id="where" style="padding: 5rem 0; background: var(--white);">
+        <div class="container">
+            <h2 class="section-title">Where to Go</h2>
+            <p class="section-subtitle">The Foundation keeps the record. Everything else lives here.</p>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; margin-top: 2.5rem;">
+                <a href="https://spec.faf.one" style="display: block; background: var(--white); border-radius: 12px; padding: 1.5rem; border: 1px solid var(--border); text-decoration: none;">
+                    <h3 style="color: var(--dark); font-size: 1.05rem; margin-bottom: 0.4rem;">Read the spec</h3>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-bottom: 0.75rem;">What .faf is: the fields, the rules, the examples.</p>
+                    <span style="color: var(--accent); font-size: 0.85rem; font-weight: 600;">spec.faf.one →</span>
+                </a>
+                <a href="https://docs.faf.one" style="display: block; background: var(--white); border-radius: 12px; padding: 1.5rem; border: 1px solid var(--border); text-decoration: none;">
+                    <h3 style="color: var(--dark); font-size: 1.05rem; margin-bottom: 0.4rem;">Use it</h3>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-bottom: 0.75rem;">The manual: install faf-cli, write project.faf, export to your tools.</p>
+                    <span style="color: var(--accent); font-size: 0.85rem; font-weight: 600;">docs.faf.one →</span>
+                </a>
+                <a href="https://context.faf.one" style="display: block; background: var(--white); border-radius: 12px; padding: 1.5rem; border: 1px solid var(--border); text-decoration: none;">
+                    <h3 style="color: var(--dark); font-size: 1.05rem; margin-bottom: 0.4rem;">Try it on a repo</h3>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-bottom: 0.75rem;">Paste a public GitHub repo and get its project.faf and score.</p>
+                    <span style="color: var(--accent); font-size: 0.85rem; font-weight: 600;">context.faf.one →</span>
+                </a>
+                <a href="https://faf.one" style="display: block; background: var(--white); border-radius: 12px; padding: 1.5rem; border: 1px solid var(--border); text-decoration: none;">
+                    <h3 style="color: var(--dark); font-size: 1.05rem; margin-bottom: 0.4rem;">Product and blog</h3>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-bottom: 0.75rem;">Releases, news, downloads and 224 posts.</p>
+                    <span style="color: var(--accent); font-size: 0.85rem; font-weight: 600;">faf.one →</span>
+                </a>
+                <a href="https://faf.one/links" style="display: block; background: var(--white); border-radius: 12px; padding: 1.5rem; border: 1px solid var(--border); text-decoration: none;">
+                    <h3 style="color: var(--dark); font-size: 1.05rem; margin-bottom: 0.4rem;">Every link</h3>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-bottom: 0.75rem;">Packages, schemas, papers, drafts and repos in one list.</p>
+                    <span style="color: var(--accent); font-size: 0.85rem; font-weight: 600;">faf.one/links →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
     <!-- Founding Sponsors Section -->
     <section class="founding-sponsors" id="sponsors" style="padding: 5rem 0; background: var(--white);">
         <div class="container">
@@ -1853,8 +1282,8 @@ faf export   # → AGENTS.md, .cursorrules,
                 <div class="footer-section">
                     <h4>Resources</h4>
                     <ul>
-                        <li><a href="https://datatracker.ietf.org/doc/draft-wolfe-faf-format/">Specification</a></li>
-                        <li><a href="#resources">SDKs</a></li>
+                        <li><a href="https://spec.faf.one">Specification</a></li>
+                        <li><a href="https://docs.faf.one">Manual</a></li>
                         <li><a href="https://faf.one/docs">Documentation</a></li>
                         <li><a href="https://faf.one/links">All links</a></li>
                     </ul>

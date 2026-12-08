@@ -10,10 +10,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Site files only (the page and the images it uses)
+      - name: Site files only (the page and the image it uses)
         run: |
           mkdir -p _site
-          cp index.html dot-faf-logo.png hero-chaos-to-clarity.png project-faf-SML-screenshot.png _site/
+          cp index.html dot-faf-logo.png _site/
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
         with:
