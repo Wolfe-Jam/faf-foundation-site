@@ -528,7 +528,8 @@
         .timeline-item.kstd .timeline-content::before { background: #00aa55; }
         .timeline-item.kmcp .timeline-content::before { background: #8B5CF6; }
         .timeline-item.kfafb .timeline-content::before { background: #E6B800; }
-        .timeline-item.k8 .timeline-content::before { background: #1a1a1a; }
+        .timeline-item.k8 .timeline-content::before { background: var(--accent-bright); }
+        .timeline-content::before { background: #1a1a1a; }
         .tl-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.25rem; margin: -1rem 0 2.5rem; font-size: 0.85rem; color: var(--gray); }
         .tl-legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 0.4rem; background: var(--c); }
 
@@ -1588,7 +1589,7 @@ faf export   # → AGENTS.md, .cursorrules,
             <h2 class="section-title">Milestones</h2>
             <p class="section-subtitle">Counted from Day 0, 8/8/2025. Today is Day <span class="day-count">487</span>.</p>
 
-            <div class="tl-legend"><span style="--c:#FF6B35">Downloads</span><span style="--c:#00D4D4">faf-cli</span><span style="--c:#00aa55">Standards</span><span style="--c:#8B5CF6">MCP</span><span style="--c:#E6B800">FAFb</span><span style="--c:#1a1a1a">8/8</span><span style="--c:#00ff88">Launches</span></div>
+            <div class="tl-legend"><span style="--c:#FF6B35">Downloads</span><span style="--c:#00D4D4">faf-cli</span><span style="--c:#00aa55">Standards</span><span style="--c:#8B5CF6">MCP</span><span style="--c:#E6B800">FAFb</span><span style="--c:#00ff88">8/8</span><span style="--c:#1a1a1a">Launches</span></div>
 
             <div class="timeline-items">
                 <div class="timeline-item k8">
