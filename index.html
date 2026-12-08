@@ -523,6 +523,14 @@
         .timeline-date .day-n { display: block; font-size: 1.15rem; }
         .timeline-date .day-date { display: block; font-size: 0.8rem; font-weight: normal; color: var(--muted); }
         .timeline-content p.fun { font-style: italic; }
+        .timeline-item.kdl .timeline-content::before { background: #FF6B35; }
+        .timeline-item.kcli .timeline-content::before { background: #00D4D4; }
+        .timeline-item.kstd .timeline-content::before { background: #00aa55; }
+        .timeline-item.kmcp .timeline-content::before { background: #8B5CF6; }
+        .timeline-item.kfafb .timeline-content::before { background: #E6B800; }
+        .timeline-item.k8 .timeline-content::before { background: #1a1a1a; }
+        .tl-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.25rem; margin: -1rem 0 2.5rem; font-size: 0.85rem; color: var(--gray); }
+        .tl-legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 0.4rem; background: var(--c); }
 
         /* Join Section */
         .join {
@@ -1580,64 +1588,66 @@ faf export   # → AGENTS.md, .cursorrules,
             <h2 class="section-title">Milestones</h2>
             <p class="section-subtitle">Counted from Day 0, 8/8/2025. Today is Day <span class="day-count">487</span>.</p>
 
+            <div class="tl-legend"><span style="--c:#FF6B35">Downloads</span><span style="--c:#00D4D4">faf-cli</span><span style="--c:#00aa55">Standards</span><span style="--c:#8B5CF6">MCP</span><span style="--c:#E6B800">FAFb</span><span style="--c:#1a1a1a">8/8</span><span style="--c:#00ff88">Launches</span></div>
+
             <div class="timeline-items">
-                <div class="timeline-item">
+                <div class="timeline-item k8">
                     <div class="timeline-date"><span class="day-n">Day 0</span><span class="day-date">Aug 8 2025</span></div>
                     <div class="timeline-content">
                         <h4>The first .faf file is written, in fafdev.tools</h4>
                         <p class="fun">One file, no fanfare. Day zero is 8/8. 🎱</p>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item kcli">
                     <div class="timeline-date"><span class="day-n">Day 47</span><span class="day-date">Sep 24 2025</span></div>
                     <div class="timeline-content">
                         <h4><a href="https://github.com/Wolfe-Jam/faf-cli" style="color: inherit; text-decoration: none; border-bottom: 1px solid var(--border);">faf-cli ships on npm</a></h4>
                         <p class="fun">The format gets its tool.</p>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item kcli">
                     <div class="timeline-date"><span class="day-n">Day 62</span><span class="day-date">Oct 9 2025</span></div>
                     <div class="timeline-content">
                         <h4>faf-cli v3</h4>
                         <p class="fun">Major version 3 within 15 days.</p>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item kmcp">
                     <div class="timeline-date"><span class="day-n">Day 70</span><span class="day-date">Oct 17 2025</span></div>
                     <div class="timeline-content">
                         <h4><a href="https://github.com/modelcontextprotocol/servers/pull/2759" style="color: inherit; text-decoration: none; border-bottom: 1px solid var(--border);">Anthropic merges claude-faf-mcp into its MCP servers list (#2759)</a></h4>
                         <p class="fun">A solo developer&#x27;s server, merged by Anthropic.</p>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item kstd">
                     <div class="timeline-date"><span class="day-n">Day 83</span><span class="day-date">Oct 30 2025</span></div>
                     <div class="timeline-content">
                         <h4><a href="https://www.iana.org/assignments/media-types/application/vnd.faf+yaml" style="color: inherit; text-decoration: none; border-bottom: 1px solid var(--border);">IANA registers application/vnd.faf+yaml</a></h4>
                         <p class="fun">Day 70 Anthropic, Day 83 IANA: the 13 days everything here stands on.</p>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item kmcp">
                     <div class="timeline-date"><span class="day-n">Day 102</span><span class="day-date">Nov 18 2025</span></div>
                     <div class="timeline-content">
                         <h4><a href="https://github.com/Wolfe-Jam/grok-faf-mcp" style="color: inherit; text-decoration: none; border-bottom: 1px solid var(--border);">grok-faf-mcp</a></h4>
                         <p class="fun">Day 100 came and went; Grok got context on day 102.</p>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item kdl">
                     <div class="timeline-date"><span class="day-n">Day 159</span><span class="day-date">Jan 14 2026</span></div>
                     <div class="timeline-content">
                         <h4>20,000 downloads</h4>
                         <p class="fun">Nobody was asked.</p>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item kstd">
                     <div class="timeline-date"><span class="day-n">Day 160</span><span class="day-date">Jan 15 2026</span></div>
                     <div class="timeline-content">
                         <h4><a href="https://doi.org/10.5281/zenodo.18251362" style="color: inherit; text-decoration: none; border-bottom: 1px solid var(--border);">Whitepaper on Zenodo (CERN), with a DOI</a></h4>
                         <p class="fun">Citable, and filed in the same building as the physics.</p>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item kstd">
                     <div class="timeline-date"><span class="day-n">Day 160</span><span class="day-date">Jan 15 2026</span></div>
                     <div class="timeline-content">
                         <h4>MCPaaS™ filed with the USPTO (99596802)</h4>
@@ -1658,14 +1668,14 @@ faf export   # → AGENTS.md, .cursorrules,
                         <p class="fun">“Don't follow. Tune in.”</p>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item kcli">
                     <div class="timeline-date"><span class="day-n">Day 200</span><span class="day-date">Feb 24 2026</span></div>
                     <div class="timeline-content">
                         <h4>faf-cli 4.5: AGENTS.md interop</h4>
                         <p class="fun">Day 200, spot on: define once, export everywhere.</p>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item kdl">
                     <div class="timeline-date"><span class="day-n">Day 203</span><span class="day-date">Feb 27 2026</span></div>
                     <div class="timeline-content">
                         <h4>30,000 downloads</h4>
@@ -1679,70 +1689,70 @@ faf export   # → AGENTS.md, .cursorrules,
                         <p class="fun">A typed client. Zero dependencies.</p>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item kfafb">
                     <div class="timeline-date"><span class="day-n">Day 223</span><span class="day-date">Mar 19 2026</span></div>
                     <div class="timeline-content">
                         <h4><a href="https://faf.one/blog/fafb-definitive-edition" style="color: inherit; text-decoration: none; border-bottom: 1px solid var(--border);">FAFb: .faf in binary form</a></h4>
                         <p class="fun">Context, compiled.</p>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item kfafb">
                     <div class="timeline-date"><span class="day-n">Day 224</span><span class="day-date">Mar 20 2026</span></div>
                     <div class="timeline-content">
                         <h4><a href="https://faf.one/blog/fafb-edition" style="color: inherit; text-decoration: none; border-bottom: 1px solid var(--border);">faf compile in faf-cli 5.2</a></h4>
                         <p class="fun">Day 224. The blog also stands at 224 posts.</p>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item kcli">
                     <div class="timeline-date"><span class="day-n">Day 226</span><span class="day-date">Mar 22 2026</span></div>
                     <div class="timeline-content">
                         <h4>faf-cli v6, Bun-native</h4>
                         <p class="fun">1,232 tests, 0 failed. Jest goes home.</p>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item kstd">
                     <div class="timeline-date"><span class="day-n">Day 278</span><span class="day-date">May 13 2026</span></div>
                     <div class="timeline-content">
                         <h4><a href="https://www.iana.org/assignments/media-types/application/vnd.fafm+yaml" style="color: inherit; text-decoration: none; border-bottom: 1px solid var(--border);">IANA registers .fafm (memory)</a></h4>
                         <p class="fun">Memory gets a media type.</p>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item kdl">
                     <div class="timeline-date"><span class="day-n">Day 316</span><span class="day-date">Jun 20 2026</span></div>
                     <div class="timeline-content">
                         <h4><a href="https://faf.one/blog/hundred-thousand" style="color: inherit; text-decoration: none; border-bottom: 1px solid var(--border);">100,000 downloads</a></h4>
                         <p class="fun">Six figures before the first birthday.</p>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item kstd">
                     <div class="timeline-date"><span class="day-n">Day 322</span><span class="day-date">Jun 26 2026</span></div>
                     <div class="timeline-content">
                         <h4><a href="https://www.iana.org/assignments/media-types/application/vnd.fafa+yaml" style="color: inherit; text-decoration: none; border-bottom: 1px solid var(--border);">IANA registers .fafa (agent)</a></h4>
                         <p class="fun">Three for three.</p>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item k8">
                     <div class="timeline-date"><span class="day-n">Day 365</span><span class="day-date">Aug 8 2026</span></div>
                     <div class="timeline-content">
                         <h4>One year of .faf</h4>
                         <p class="fun">Born 8/8, one today on 8/8. 🎱</p>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item kfafb">
                     <div class="timeline-date"><span class="day-n">Day 404</span><span class="day-date">Sep 16 2026</span></div>
                     <div class="timeline-content">
                         <h4><a href="https://faf.one/blog/fafb-early-access" style="color: inherit; text-decoration: none; border-bottom: 1px solid var(--border);">fafb 0.9 early access</a></h4>
                         <p class="fun">Day 404, and fafb was very much found.</p>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item kcli">
                     <div class="timeline-date"><span class="day-n">Day 414</span><span class="day-date">Sep 26 2026</span></div>
                     <div class="timeline-content">
                         <h4>faf-cli v8</h4>
                         <p class="fun">Version 8, one year and seven weeks in.</p>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item kdl">
                     <div class="timeline-date"><span class="day-n">Day 486</span><span class="day-date">Dec 7 2026</span></div>
                     <div class="timeline-content">
                         <h4><a href="https://faf.one/blog/two-hundred-fifty-thousand" style="color: inherit; text-decoration: none; border-bottom: 1px solid var(--border);">250,000 downloads, and faf-cli 8.15 Every Command Edition</a></h4>
