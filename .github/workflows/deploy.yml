@@ -3,6 +3,8 @@ name: Deploy to Cloudflare Pages
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '0 6 * * 1'   # weekly, Monday 06:00 UTC: refresh the live values
   workflow_dispatch:
 
 jobs:
@@ -10,13 +12,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Site files only (the page and the images it uses)
+      - name: Site files only (the page and the image it uses)
         run: |
           mkdir -p _site
-          cp index.html dot-faf-logo.png hero-chaos-to-clarity.png project-faf-SML-screenshot.png _site/
+          cp dot-faf-logo.png _site/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fill live values (downloads, IETF revisions, latest posts, updated date)
+        run: node .github/scripts/fill.mjs index.html _site/index.html
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: 1bf695f464907ab0615bc69e7b52e2bf
-          command: pages deploy _site --project-name=faf-foundation --branch=main
+          command: pages deploy _site --project-name=faf-foundation --branch=${{ github.ref_name }}

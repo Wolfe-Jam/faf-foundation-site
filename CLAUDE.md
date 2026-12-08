@@ -37,7 +37,7 @@ Static website for the FAF Foundation at foundation.faf.one - stewards of the Fo
 
 - **Type**: Static HTML site (no build system)
 - **Stack**: HTML, CSS, vanilla JavaScript
-- **Deployment**: Cloudflare Pages at foundation.faf.one (manual: `wrangler pages deploy <export> --project-name=faf-foundation`)
+- **Deployment**: Cloudflare Pages at foundation.faf.one, by the GitHub Action on every merge to main and every Monday 06:00 UTC. It ships only index.html + dot-faf-logo.png; `.github/scripts/fill.mjs` fills the `<!--auto:key-->` spans (downloads, IETF revisions, latest posts, updated date) at build time, and keeps the committed value if a source fails
 - **Design System**: canonical FAF-Green (--accent: #00aa55)
 
 ## Key Files
@@ -67,23 +67,30 @@ open index.html          # Preview locally
 
 ## Content Sections
 
-1. Hero - Foundation tagline and CTAs
-2. Mission - Open standard, vendor neutral, community driven
-3. Pillars - Speed, Precision, Universality, Openness
-4. Resources - SDKs, specs, tools
-5. Governance - Rust Foundation model
-6. Timeline - FAF milestones
-7. Join - Email signup form
+1. Hero - tagline, IANA + Anthropic MCP badges
+2. Latest - newest Release/Milestone posts from faf.one (auto, weekly)
+3. Standards Record - IANA x3, IETF drafts, Anthropic #2759, Zenodo papers
+4. Who It's For - Developers, AI Agents, Teams
+5. Mission
+6. Governance - foundation in formation; legal entity when needed
+7. Roadmap
+8. Milestones - Day N from 8/8/2025, live counter; dots in FAF colours, FAFb rust
+9. Where to Go - spec.faf.one, docs.faf.one, context.faf.one, faf.one, faf.one/links
+10. Founding Sponsors, Join (Formspree f/xnngaegg)
+
+Anything that changes on its own goes in an auto span, never typed in by hand.
 
 ## Related Sites
 
 - faf.one - Main FAF site
-- fafcli.dev - CLI documentation
+- spec.faf.one - Specification
+- docs.faf.one - Manual
+- context.faf.one - Try it on a repo
 - github.com/Wolfe-Jam/faf - Specification repo
 
 ## Editing Guidelines
 
-- Maintain fafcli.dev color consistency
+- FAF colours only (orange, cyan, FAF green, black; app key colours such as FAFb rust)
 - Keep single-file architecture (no external CSS/JS)
 - WIP modal for incomplete links
 - Logo hover: green checkmark → orange smiley 🧡
