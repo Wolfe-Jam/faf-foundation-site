@@ -15,7 +15,7 @@ The FAF Foundation is the institutional steward of the FAF formats — it mainta
 - Stewardship of the formats' IANA registrations.
 
 ## 3. Change control
-**Change controller: FAF Foundation** — contact `team@faf.one`. A single entity holds change control for every FAF format and registration, giving a stable, unambiguous point of authority that is consistent across all IANA records. The Foundation's working repository is the canonical location for specification work and public decision-making.
+**Change controller:** the FAF Foundation is the change controller for `.fafm` and `.fafa`; for `.faf` it is James Wolfe, the format's author, as the IANA record shows. Contact `team@faf.one`. The aim is one point of authority across every FAF format and registration. The Foundation's working repository is the canonical location for specification work and public decision-making.
 
 ## 4. Decision process
 Substantive changes follow an open, four-stage path, recorded in public:
@@ -28,7 +28,7 @@ Substantive changes follow an open, four-stage path, recorded in public:
 FAF formats use semantic versioning. Backward compatibility is a primary goal: registered media types remain valid across revisions, and consumers treat unknown fields as forward-compatible. Breaking changes require a new major version and a documented migration path.
 
 ## 6. IANA stewardship
-The Foundation is the change controller of record for the FAF registrations:
+The FAF registrations, all with James Wolfe as registrant (change controller: James Wolfe for `.faf`, FAF Foundation for `.fafm` and `.fafa`):
 
 | Format | Media type | Registered |
 |---|---|---|
@@ -48,7 +48,7 @@ FAF is in production use across the MCP server family (Claude, Grok, Gemini), th
 Contribution is open to all through the Foundation's public repository. The Foundation is seeking founding sponsors to support long-term sustainability and standards work — early supporters help shape the roadmap.
 
 ## 10. Model
-The Foundation follows the established open-foundation model (in the spirit of the Rust Foundation): a neutral steward maintaining an open standard through a transparent, public process.
+The Foundation follows the established open-foundation model : a neutral steward maintaining an open standard through a transparent, public process.
 
 ## Contact
 FAF Foundation · `team@faf.one` · [foundation.faf.one](https://foundation.faf.one)
