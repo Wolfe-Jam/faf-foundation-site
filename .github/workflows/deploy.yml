@@ -15,7 +15,7 @@ jobs:
       - name: Site files only (the page and the image it uses)
         run: |
           mkdir -p _site
-          cp dot-faf-logo.png _site/
+          cp dot-faf-logo.png 404.html _site/
       - uses: actions/setup-node@v4
         with:
           node-version: 22

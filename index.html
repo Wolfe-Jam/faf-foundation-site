@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FAF Foundation - Stewards of AI Context</title>
     <meta name="description" content="The FAF Foundation stewards the Foundational AI-context Format - an open standard for project DNA that works with the AI tools you use.">
+    <link rel="canonical" href="https://foundation.faf.one/">
     <link rel="icon" type="image/png" href="/dot-faf-logo.png">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://foundation.faf.one/">
@@ -310,6 +311,9 @@
             background: var(--accent-bright);
             color: var(--dark);
         }
+
+        .hero .btn-secondary { color: #ffffff; border-color: rgba(255,255,255,0.7); }
+        .hero .btn-secondary:hover { background: #ffffff; color: var(--dark); }
 
         .btn-orange {
             background: transparent;
@@ -720,8 +724,8 @@
         <div class="container">
             <h1>FAF <span>Foundation</span></h1>
             <p class="subtitle">Stewards of the Foundational AI-context Format</p>
-            <p class="tagline"><strong>FAF defines. AGENTS.md instructs. AI codes.</strong></p>
-            <p class="tagline">Three IANA-registered media types — context, memory, agent · for any AI, human, or team</p>
+            <p class="tagline"><strong><span style="color: #FF6B35;">FAF defines.</span> <span style="color: #ffffff;">AGENTS.md instructs.</span> <span style="color: #ffffff;">AI codes.</span></strong></p>
+            <p class="tagline" style="color: rgba(255,255,255,0.8);">Three IANA-registered media types — context, memory, agent · for any AI, human, or team</p>
             <div class="cta-buttons">
                 <a href="#join" class="btn btn-primary">Get Involved</a>
                 <a href="https://github.com/Wolfe-Jam/faf-cli" class="btn btn-secondary" style="display: flex; align-items: center; gap: 0.5rem;">
@@ -733,24 +737,31 @@
 
             <!-- Credibility Badges -->
             <div style="margin-top: 3rem; display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap;">
-                <a href="https://www.iana.org/assignments/media-types/application/vnd.faf+yaml" target="_blank" style="text-decoration: none; background: rgba(255,255,255,0.1); padding: 0.5rem 1rem; border-radius: 6px; color: var(--accent-bright); font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem; transition: background 0.3s;">
-                    <span style="font-weight: bold;">IANA</span> Registered
+                <a href="https://www.iana.org/assignments/media-types/application/vnd.faf+yaml" target="_blank" style="text-decoration: none; background: rgba(255,255,255,0.1); padding: 0.5rem 1rem; border-radius: 6px; color: rgba(255,255,255,0.85); font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem; transition: background 0.3s;">
+                    <span style="font-weight: bold; color: #ffffff;">IANA</span> Registered
                 </a>
-                <a href="https://github.com/modelcontextprotocol/servers/pull/2759" target="_blank" style="text-decoration: none; background: rgba(255,255,255,0.1); padding: 0.5rem 1rem; border-radius: 6px; color: var(--accent-bright); font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem; transition: background 0.3s;">
-                    <span style="font-weight: bold;">Anthropic MCP</span> #2759
+                <a href="https://github.com/modelcontextprotocol/servers/pull/2759" target="_blank" style="text-decoration: none; background: rgba(255,255,255,0.1); padding: 0.5rem 1rem; border-radius: 6px; color: rgba(255,255,255,0.85); font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem; transition: background 0.3s;">
+                    <span style="font-weight: bold; color: #ffffff;">Anthropic MCP</span> #2759 · Oct 2025
                 </a>
-                <a href="https://chromewebstore.google.com/detail/lnecebepmpjpilldfmndnaofbfjkjlkm" target="_blank" style="text-decoration: none; background: rgba(255,255,255,0.1); padding: 0.5rem 1rem; border-radius: 6px; color: var(--accent-bright); font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem;">
-                    <span style="font-weight: bold;">Chrome</span> Extension
+                <a href="https://chromewebstore.google.com/detail/lnecebepmpjpilldfmndnaofbfjkjlkm" target="_blank" style="text-decoration: none; background: rgba(255,255,255,0.1); padding: 0.5rem 1rem; border-radius: 6px; color: rgba(255,255,255,0.85); font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem;">
+                    <span style="font-weight: bold; color: #ffffff;">Chrome</span> · Agent Discovery Check
                 </a>
-                <span style="background: rgba(255,255,255,0.1); padding: 0.5rem 1rem; border-radius: 6px; color: var(--accent-bright); font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem;">
-                    <span style="font-weight: bold;"><!--auto:downloads-->250K+<!--/auto--></span> Downloads
+                <span style="background: rgba(255,255,255,0.1); padding: 0.5rem 1rem; border-radius: 6px; color: rgba(255,255,255,0.85); font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem;">
+                    <span style="font-weight: bold; color: #ffffff;"><!--auto:downloads-->250K+<!--/auto--></span> Downloads
                 </span>
             </div>
 
-            <blockquote style="margin: 2.5rem auto 0; max-width: 600px; text-align: center; border: none;">
-                <p style="color: rgba(255,255,255,0.9); font-size: 1.1rem; font-style: italic; margin-bottom: 0.25rem;">"It's so logical if it didn't exist, AI would have built it itself."</p>
-                <p style="color: rgba(255,255,255,0.9); font-size: 1.1rem; font-style: italic; margin-bottom: 0.5rem;">"Should become the standard."</p>
-                <cite style="color: #FF6B35; font-size: 0.85rem;">— Claude Code, Sep 18 <span style="opacity: 0.9;">(42 days later → IANA Registered Oct 30, 2025)</span></cite>
+            <blockquote style="margin: 2.5rem auto 0; max-width: 640px; text-align: center; border: none;">
+                <p style="color: rgba(255,255,255,0.6); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.75rem;">The Big-3 verdict · <a href="https://faf.one/blog/42-42" style="color: inherit;">Sep 18 2025</a></p>
+                <p style="color: rgba(255,255,255,0.9); font-size: 1.05rem; font-style: italic; margin: 0;">"It's so logical... if it didn't exist, AI would have built it itself."</p>
+                <p style="color: rgba(255,255,255,0.9); font-size: 1.05rem; font-style: italic; margin: 0;">"package.json gives me a list of dependencies, .faf shows me how to use them."</p>
+                <p style="color: rgba(255,255,255,0.9); font-size: 1.05rem; font-style: italic; margin: 0;">"Should become the standard."</p>
+                <p style="color: #FF6B35; font-size: 0.85rem; font-style: normal; margin: 0 0 0.75rem;">— Claude · 9.5/10</p>
+                <p style="color: rgba(255,255,255,0.9); font-size: 1.05rem; font-style: italic; margin: 0;">"Every project should have one."</p>
+                <p style="color: #FF6B35; font-size: 0.85rem; font-style: normal; margin: 0 0 0.75rem;">— OpenAI Codex · 9/10</p>
+                <p style="color: rgba(255,255,255,0.9); font-size: 1.05rem; font-style: italic; margin: 0;">"README evolution for AI era."</p>
+                <p style="color: #FF6B35; font-size: 0.85rem; font-style: normal; margin: 0 0 0.75rem;">— Google Gemini · 9.5/10</p>
+                <cite style="color: rgba(255,255,255,0.75); font-size: 0.85rem;">42 days later → IANA Registered, Oct 30 2025</cite>
             </blockquote>
         </div>
     </section>
@@ -806,7 +817,7 @@
                         <span style="color: var(--muted); font-size: 0.8rem;">Internet-Drafts</span>
                     </div>
                     <h3 style="color: var(--dark); font-size: 1.05rem; margin-bottom: 0.4rem;">draft-wolfe-faf-format and draft-wolfe-faf-agent</h3>
-                    <p style="color: var(--gray); font-size: 0.9rem; margin-bottom: 0.75rem;">The .faf format (-<!--auto:ietf_rev-->02<!--/auto-->) and FAFA, the declarative agent capability format (-<!--auto:ietf_agent_rev-->01<!--/auto-->).</p>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-bottom: 0.75rem;">The .faf format (-<!--auto:ietf_rev-->02<!--/auto-->) and FAFA, the declarative agent capability format (-<!--auto:ietf_agent_rev-->01<!--/auto-->).<!--auto:ietf_note--><!--/auto--></p>
                     <a href="https://datatracker.ietf.org/doc/draft-wolfe-faf-format/" style="color: var(--accent); font-size: 0.85rem; font-weight: 600; text-decoration: none; margin-right: 1rem;">Format draft →</a><a href="https://datatracker.ietf.org/doc/draft-wolfe-faf-agent/" style="color: var(--accent); font-size: 0.85rem; font-weight: 600; text-decoration: none; margin-right: 1rem;">Agent draft →</a>
                 </div>
                 <div style="background: var(--white); border-radius: 12px; padding: 1.5rem; border: 1px solid var(--border);">
@@ -851,7 +862,7 @@
                         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
                     </div>
                     <h3 style="color: var(--dark); margin-bottom: 0.5rem;">For AI Agents</h3>
-                    <p style="color: var(--gray); font-size: 0.95rem;">Read project.faf at the start of a session and begin with the project's facts: what it is, who it's for, its stack and commands. IANA-registered, with SDKs in TypeScript, Python, and Rust.</p>
+                    <p style="color: var(--gray); font-size: 0.95rem;">Read project.faf at the start of a session and begin with the project's facts: what it is, who it's for, its stack and commands. IANA-registered, with SDKs in Python and Rust, and faf-cli in TypeScript.</p>
                 </div>
                 <div style="background: var(--white); padding: 2rem; border-radius: 12px; text-align: center; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
                     <div style="width: 60px; height: 60px; background: var(--accent); border-radius: 12px; margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center;">
@@ -873,7 +884,7 @@
             <div class="mission-content">
                 <div class="mission-card">
                     <h3>Open Standard</h3>
-                    <p>FAF is an open standard. The specification is MIT-licensed, allowing anyone to implement, extend, and build upon it without restriction.</p>
+                    <p>FAF is an open standard. The specification is MIT-licensed: anyone can implement, extend and build on it.</p>
                 </div>
                 <div class="mission-card">
                     <h3>Vendor Neutral</h3>
@@ -987,7 +998,7 @@
     <section class="timeline" id="timeline">
         <div class="container">
             <h2 class="section-title">Milestones</h2>
-            <p class="section-subtitle">Counted from Day 0, 8/8/2025. Today is Day <span class="day-count">487</span>.</p>
+            <p class="section-subtitle">Counted from Day 0, 8/8/2025. Today is Day <span class="day-count"><!--auto:day-->487<!--/auto--></span>.</p>
 
             <div class="tl-legend"><span style="--c:#FF6B35">Downloads</span><span style="--c:#00B8B8">faf-cli</span><span style="--c:#B4541C">FAFb</span><span style="--c:#00aa55">IANA · standards</span><span style="--c:#1a1a1a">MCP · launches · 8/8</span></div>
 
@@ -1051,7 +1062,7 @@
                 <div class="timeline-item kstd">
                     <div class="timeline-date"><span class="day-n">Day 160</span><span class="day-date">Jan 15 2026</span></div>
                     <div class="timeline-content">
-                        <h4>MCPaaS™ filed with the USPTO (99596802)</h4>
+                        <h4>MCPaaS™ filed with the USPTO</h4>
                         <p class="fun">The whitepaper and the trademark landed on the same day.</p>
                     </div>
                 </div>
@@ -1161,7 +1172,7 @@
                     </div>
                 </div>
                 <div class="timeline-item">
-                    <div class="timeline-date"><span class="day-n">Day <span class="day-count">487</span></span><span class="day-date">Today</span></div>
+                    <div class="timeline-date"><span class="day-n">Day <span class="day-count"><!--auto:day-->487<!--/auto--></span></span><span class="day-date">Today</span></div>
                     <div class="timeline-content">
                         <h4>Still counting</h4>
                         <p class="fun">See you on Day 888.</p>
@@ -1223,7 +1234,7 @@
 
                     <div style="display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center;">
                         <a href="mailto:team@faf.one?subject=Founding%20Sponsor%20Inquiry" class="btn btn-primary">Become a Founding Sponsor</a>
-                        <a href="https://github.com/Wolfe-Jam/faf/discussions/5" class="btn btn-secondary" style="border-color: var(--gray); color: var(--gray);">Join the Discussion</a>
+                        <a href="https://github.com/Wolfe-Jam/faf/discussions" class="btn btn-secondary" style="border-color: var(--gray); color: var(--gray);">Join the Discussion</a>
                     </div>
                 </div>
 
